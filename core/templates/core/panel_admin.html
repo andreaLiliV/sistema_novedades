@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Panel ADMIN</title></head>
+<body>
+  <h1>Panel ADMIN</h1>
+  <p>Usuario: {{ user_obj.username }} ({{ user_obj.email }})</p>
+  <p>Rol: {{ role }}</p>
+  <p><a href="{% url 'logout' %}">Cerrar sesión</a></p>
+</body>
+</html>
